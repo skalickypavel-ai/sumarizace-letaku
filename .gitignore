@@ -1,0 +1,17 @@
+# Stažené letáky – velké binární soubory
+app/Download/*.png
+app/Download/*.jpg
+app/Download/*.webp
+
+# Log analýz – generovaný obsah
+app/log.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Playwright cache
+.playwright/
